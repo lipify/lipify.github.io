@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Bitty Names — let's choose a baby name together</title>
+<meta name="description" content="Your partner shared their favourite baby names. Open them in Bitty Names to see the names you both like.">
+<meta property="og:title" content="Let's choose a baby name together">
+<meta property="og:description" content="Open the list in Bitty Names to see the names you both like.">
+<meta property="og:image" content="https://lipify.github.io/babynames/x/icon.png">
+<meta name="theme-color" content="#6a5acd">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg: #f6f5fb; --card: #fff; --ink: #1d1b29; --muted: #615d75; --acc: #6a5acd; --acc-soft: #ece9fa; --on-acc: #fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #131219; --card: #1d1b26; --ink: #ecebf3; --muted: #a29fb5; --acc: #9c90f0; --acc-soft: #2a2640; --on-acc: #141221; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px 18px;
+         background: var(--bg); color: var(--ink); font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { width: 100%; max-width: 420px; background: var(--card); border-radius: 28px; padding: 32px 24px 26px; text-align: center;
+         box-shadow: 0 10px 40px rgba(40, 30, 90, .08); }
+  img { width: 84px; height: 84px; border-radius: 22px; }
+  .brand { margin: 10px 0 18px; font-weight: 700; color: var(--acc); letter-spacing: .3px; }
+  h1 { margin: 0 0 8px; font-size: 24px; line-height: 1.25; }
+  p { margin: 0 0 18px; color: var(--muted); }
+  .btn { display: block; width: 100%; margin: 10px 0 0; padding: 15px 18px; border: 0; border-radius: 16px; font: inherit;
+         font-weight: 650; text-decoration: none; cursor: pointer; }
+  .primary { background: var(--acc); color: var(--on-acc); }
+  .secondary { background: var(--acc-soft); color: var(--ink); }
+  .link { background: none; color: var(--acc); padding: 10px; }
+  .hint { margin: 14px 0 0; font-size: 14px; }
+  .small { margin: 22px 0 0; font-size: 12.5px; }
+  .small a { color: var(--muted); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon.png" alt="">
+  <div class="brand">Bitty Names</div>
+  <h1 id="title"></h1>
+  <p id="body"></p>
+  <a class="btn primary" id="open" hidden></a>
+  <a class="btn secondary" id="play" href="https://play.google.com/store/apps/details?id=com.lipify.babynames"></a>
+  <button class="btn link" id="copy" type="button" hidden></button>
+  <p class="hint" id="hint" hidden></p>
+  <p class="small"><span id="private"></span><br><a href="/babynames/privacy-policy.html" id="policy"></a></p>
+</main>
+<script>
+const T = {
+  en: { title: "Your partner shared their favourite names", body: "Open the list in Bitty Names to see the names you both like.",
+        noCode: "Choose a baby name together", noCodeBody: "Swipe names on your own, then swap lists and see the ones you both like.",
+        open: "Open in Bitty Names", play: "Get it on Google Play", copy: "Copy the code", copied: "Copied! In the app: Together → Paste code.",
+        install: "No app yet? Install it, then come back to this link and tap “Open in Bitty Names”.", ios: "Bitty Names is on Android. Copy the code and paste it in the app: Together → Paste code.",
+        private: "The list is inside this link and never reaches a server.", policy: "Privacy Policy" },
+  de: { title: "Dein Partner hat seine Lieblingsnamen geteilt", body: "Öffne die Liste in Bitty Names und sieh, welche Namen euch beiden gefallen.",
+        noCode: "Wählt gemeinsam einen Babynamen", noCodeBody: "Jeder wischt für sich, dann tauscht ihr die Listen und seht, welche Namen euch beiden gefallen.",
+        open: "In Bitty Names öffnen", play: "Bei Google Play laden", copy: "Code kopieren", copied: "Kopiert! In der App: Zusammen → Code einfügen.",
+        install: "Noch keine App? Installiere sie, komm zu diesem Link zurück und tippe auf „In Bitty Names öffnen“.", ios: "Bitty Names gibt es für Android. Kopiere den Code und füge ihn in der App ein: Zusammen → Code einfügen.",
+        private: "Die Liste steckt in diesem Link und erreicht nie einen Server.", policy: "Datenschutzerklärung" },
+  es: { title: "Tu pareja ha compartido sus nombres favoritos", body: "Abre la lista en Bitty Names para ver los nombres que os gustan a los dos.",
+        noCode: "Elegid juntos el nombre del bebé", noCodeBody: "Cada uno desliza por su cuenta; luego intercambiáis las listas y veis los nombres que os gustan a los dos.",
+        open: "Abrir en Bitty Names", play: "Descargar en Google Play", copy: "Copiar el código", copied: "¡Copiado! En la app: Juntos → Pegar código.",
+        install: "¿Aún no tienes la app? Instálala, vuelve a este enlace y toca «Abrir en Bitty Names».", ios: "Bitty Names está en Android. Copia el código y pégalo en la app: Juntos → Pegar código.",
+        private: "La lista va dentro de este enlace y nunca llega a un servidor.", policy: "Política de privacidad" },
+  fr: { title: "Votre partenaire a partagé ses prénoms préférés", body: "Ouvrez la liste dans Bitty Names pour voir les prénoms que vous aimez tous les deux.",
+        noCode: "Choisissez le prénom de bébé à deux", noCodeBody: "Chacun swipe de son côté, puis vous échangez vos listes et voyez les prénoms que vous aimez tous les deux.",
+        open: "Ouvrir dans Bitty Names", play: "Disponible sur Google Play", copy: "Copier le code", copied: "Copié ! Dans l’app : Ensemble → Coller le code.",
+        install: "Pas encore l’app ? Installez-la, revenez sur ce lien et touchez « Ouvrir dans Bitty Names ».", ios: "Bitty Names est sur Android. Copiez le code et collez-le dans l’app : Ensemble → Coller le code.",
+        private: "La liste est dans ce lien et n’atteint jamais aucun serveur.", policy: "Politique de confidentialité" },
+  it: { title: "Il tuo partner ha condiviso i suoi nomi preferiti", body: "Apri la lista in Bitty Names per vedere i nomi che piacciono a entrambi.",
+        noCode: "Scegliete insieme il nome del bebè", noCodeBody: "Ognuno scorre per conto suo, poi vi scambiate le liste e vedete i nomi che piacciono a entrambi.",
+        open: "Apri in Bitty Names", play: "Disponibile su Google Play", copy: "Copia il codice", copied: "Copiato! Nell’app: Insieme → Incolla codice.",
+        install: "Non hai ancora l’app? Installala, torna a questo link e tocca «Apri in Bitty Names».", ios: "Bitty Names è su Android. Copia il codice e incollalo nell’app: Insieme → Incolla codice.",
+        private: "La lista è dentro questo link e non arriva mai a un server.", policy: "Informativa sulla privacy" },
+  pt: { title: "O seu par partilhou os nomes favoritos", body: "Abra a lista no Bitty Names para ver os nomes de que ambos gostam.",
+        noCode: "Escolham juntos o nome do bebé", noCodeBody: "Cada um desliza sozinho; depois trocam as listas e veem os nomes de que ambos gostam.",
+        open: "Abrir no Bitty Names", play: "Disponível no Google Play", copy: "Copiar o código", copied: "Copiado! Na app: Juntos → Colar código.",
+        install: "Ainda não tem a app? Instale-a, volte a este link e toque em «Abrir no Bitty Names».", ios: "O Bitty Names está no Android. Copie o código e cole-o na app: Juntos → Colar código.",
+        private: "A lista está dentro deste link e nunca chega a um servidor.", policy: "Política de privacidade" },
+  ru: { title: "Партнёр поделился любимыми именами", body: "Откройте список в Bitty Names и посмотрите, какие имена нравятся вам обоим.",
+        noCode: "Выбирайте имя малышу вместе", noCodeBody: "Каждый листает имена сам, потом вы обмениваетесь списками и видите, какие нравятся обоим.",
+        open: "Открыть в Bitty Names", play: "Скачать в Google Play", copy: "Скопировать код", copied: "Скопировано! В приложении: Вдвоём → Вставить код.",
+        install: "Приложения ещё нет? Установите его, вернитесь к этой ссылке и нажмите «Открыть в Bitty Names».", ios: "Bitty Names есть для Android. Скопируйте код и вставьте его в приложении: Вдвоём → Вставить код.",
+        private: "Список хранится в самой ссылке и не попадает ни на какой сервер.", policy: "Политика конфиденциальности" },
+  tr: { title: "Eşin en sevdiği isimleri paylaştı", body: "İkinizin de beğendiği isimleri görmek için listeyi Bitty Names’te aç.",
+        noCode: "Bebeğin adını birlikte seçin", noCodeBody: "Herkes kendi başına kaydırır, sonra listeleri değiştirip ikinizin de beğendiği isimleri görürsünüz.",
+        open: "Bitty Names’te aç", play: "Google Play’den indir", copy: "Kodu kopyala", copied: "Kopyalandı! Uygulamada: Birlikte → Kodu yapıştır.",
+        install: "Uygulama yok mu? Yükle, bu bağlantıya geri dön ve “Bitty Names’te aç”a dokun.", ios: "Bitty Names Android’de. Kodu kopyala ve uygulamada yapıştır: Birlikte → Kodu yapıştır.",
+        private: "Liste bu bağlantının içinde, hiçbir sunucuya ulaşmaz.", policy: "Gizlilik Politikası" },
+};
+const lang = (navigator.languages || [navigator.language || "en"]).map(l => l.slice(0, 2).toLowerCase()).find(l => T[l]) || "en";
+const t = T[lang];
+document.documentElement.lang = lang;
+const $ = id => document.getElementById(id);
+const play = $("play").href;
+
+// The code is in the fragment (#BN1:…): browsers never send it to the server.
+let code = "";
+try { code = decodeURIComponent(location.hash.slice(1)).trim(); } catch (e) {}
+const valid = /^BN1:[A-Za-z0-9_-]+$/.test(code);
+const android = /Android/i.test(navigator.userAgent);
+
+$("title").textContent = valid ? t.title : t.noCode;
+$("body").textContent = valid ? t.body : t.noCodeBody;
+$("play").textContent = t.play;
+$("private").textContent = t.private;
+$("policy").textContent = t.policy;
+if (valid) {
+  if (android) {
+    const open = $("open");
+    open.textContent = t.open;
+    open.href = "intent://open/x?c=" + encodeURIComponent(code) +
+      "#Intent;scheme=bittynames;package=com.lipify.babynames;S.browser_fallback_url=" + encodeURIComponent(play) + ";end";
+    open.hidden = false;
+    $("hint").textContent = t.install;
+  } else {
+    $("hint").textContent = t.ios;
+  }
+  $("hint").hidden = false;
+  const copy = $("copy");
+  copy.textContent = t.copy;
+  copy.hidden = false;
+  copy.onclick = async () => {
+    try { await navigator.clipboard.writeText(code); }
+    catch (e) {
+      const a = document.createElement("textarea"); a.value = code; document.body.appendChild(a); a.select();
+      document.execCommand("copy"); a.remove();
+    }
+    $("hint").textContent = t.copied;
+  };
+}
+</script>
+</body>
+</html>

@@ -12,7 +12,7 @@
 <header class="doc-head">
   <p class="app">Healthlytics</p>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: November 26, 2026</p>
+  <p class="updated">Last updated: December 21, 2026</p>
 </header>
 <main class="doc">
 <p class="summary">Healthlytics is an offline health diary. Everything you record stays on your phone. We, the developer, have no servers and never receive your data. There are no ads, no analytics and no accounts. The optional Healthlytics Pro subscription is handled entirely by Google Play.</p>
@@ -29,14 +29,15 @@
     <li><strong>Menstrual cycle records:</strong> period days, flow, symptoms and notes, and your usual cycle and period length. The forecast of your next period is calculated on your device.</li>
     <li><strong>Blood pressure records:</strong> systolic and diastolic values, pulse, time, arm, body position and notes.</li>
     <li><strong>Your own trackers</strong> (for example weight, sleep or mood) and their records.</li>
-    <li><strong>Reminders</strong> you set up, and app settings (theme, first day of the week).</li>
+    <li><strong>Reminders</strong> you set up, and app settings (theme, language, first day of the week, order of the home screen cards, which tips you have seen).</li>
+    <li><strong>Healthlytics Pro status:</strong> whether Pro is active and until when, cached so that Pro also works offline. It is checked again with Google Play from time to time.</li>
 </ul>
 <p class="highlight"><strong>No backup.</strong> The App turns off Android cloud backup and device-to-device transfer for its data. If you uninstall the App or change phones, your records are lost unless you export them first (Settings → Export CSV).</p>
 
 <h2>3. Exporting, Importing and Reports</h2>
 <ul>
     <li><strong>Export:</strong> Settings → Export CSV creates a ZIP file with your records (CSV files and a data file for import) and opens the system share sheet.</li>
-    <li><strong>Import:</strong> Settings → Import from file reads a ZIP you choose (for example the export from your old phone) and replaces the data in the App. The App only reads the file you pick; it does not access other files.</li>
+    <li><strong>Import:</strong> Settings → Import from file reads a ZIP you choose (for example the export from your old phone) and replaces the data in the App. The App only reads the file you pick; it does not access other files. Right before an import the App keeps a temporary copy of your previous data in its private storage so that you can undo the import; the copy is deleted afterwards.</li>
     <li><strong>Report for the doctor:</strong> the App can create a PDF report of your records on your device. You decide whether to print it or share it.</li>
     <li><strong>Year in review:</strong> the App can create an image summarizing your year on your device. You choose which parts appear on it and whether to share it.</li>
 </ul>
@@ -51,10 +52,11 @@
 
 <h2>5. Permissions</h2>
 <ul>
-    <li><strong>Notifications</strong> (POST_NOTIFICATIONS) — only for the reminders you turn on (for example a blood pressure reminder, or the monthly summary, which is switched on together with your first reminder). The App asks for it the first time you turn a reminder on. Cycle reminders never mention your cycle. Reminders are marked as private: if your phone hides sensitive notification content on the lock screen, only “Healthlytics” is shown there.</li>
+    <li><strong>Notifications</strong> (POST_NOTIFICATIONS) — only for the reminders you turn on (for example a blood pressure reminder, or the weekly and monthly summaries, which are switched on together with your first reminder) and, while a headache you recorded is still going, a quiet notification with the time it started and an “Ended” button (you can turn it off in Reminders). The App asks for the permission the first time you turn a reminder on. Cycle reminders never mention your cycle. Reminders are marked as private: if your phone hides sensitive notification content on the lock screen, only “Healthlytics” is shown there.</li>
     <li><strong>Vibration</strong> (VIBRATE) — so that a reminder can vibrate when it arrives.</li>
     <li><strong>Google Play billing</strong> (com.android.vending.BILLING) — lets the Google Play app show Healthlytics Pro prices and make and check purchases.</li>
     <li><strong>Run at startup</strong> (RECEIVE_BOOT_COMPLETED) — to restore your reminders after the phone restarts or the App is updated.</li>
+    <li><strong>Keep the device awake briefly</strong> (WAKE_LOCK) — added by Android’s WorkManager library, which the home-screen widget component includes, so that a short background task can finish. The App does not keep the screen on.</li>
 </ul>
 <p>The App requests no other permissions: no internet, location, camera, contacts or storage access.</p>
 <p><strong>Home-screen widget:</strong> if you add it, it shows short status lines from your diary (for example that a headache is ongoing) on your home screen, where others may see them. Remove it from the home screen at any time.</p>
@@ -69,7 +71,7 @@
 <ul>
     <li><strong>Access:</strong> all your data is in the App and can be exported at any time (Settings → Export CSV).</li>
     <li><strong>Subscription:</strong> cancel Healthlytics Pro at any time in Google Play (Profile → Payments &amp; subscriptions → Subscriptions). Uninstalling the App does not cancel it. Purchase records are kept by Google under your Google account.</li>
-    <li><strong>Deletion:</strong> delete single records in the App, delete everything with Settings → Delete all data, or uninstall the App. Because there is no backup, deleted data cannot be restored.</li>
+    <li><strong>Deletion:</strong> delete single records in the App, delete everything with Settings → Delete all data (this also removes the temporary copies the App made for import and export), or uninstall the App. Because there is no backup, deleted data cannot be restored.</li>
 </ul>
 
 <h2>9. Changes to This Policy</h2>

@@ -12,14 +12,14 @@
 <header class="doc-head">
   <p class="app">Lexinfy</p>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: November 15, 2026</p>
+  <p class="updated">Last updated: December 22, 2026</p>
 </header>
 <main class="doc">
 <p>Welcome to <strong>Lexinfy</strong> ("the App"). This Privacy Policy explains how we handle information when you use our word-search and vocabulary-learning game. Lexinfy is designed for a general audience, and its content and ads are family-friendly.</p>
 
 <h2>1. Information We Collect</h2>
-<p><strong>We, the developer, do not collect or receive any personal information.</strong> We have no servers and no access to your data.</p>
-<p>All game data — including your progress, learned words, coins, streak, settings, and preferences — is stored exclusively on your device using local storage and is not sent to us.</p>
+<p><strong>We do not ask for your name, email or any account.</strong> The only information we receive is anonymous usage statistics (see section 4), which you can turn off in Settings.</p>
+<p>All game data — including your progress, learned words, coins, streak, settings, and preferences — is stored on your device using local storage. We do not receive this data itself; usage statistics include only a few counts from it, such as how many words you have learned and the length of your streak (see section 4).</p>
 <p>The App includes the Google Mobile Ads SDK (Google AdMob), which collects certain data from your device to show ads, as described in section 3: your IP address (used to estimate approximate location), interactions with ads and the App, diagnostic information, and device identifiers such as the advertising ID. This data is sent to Google, encrypted in transit, and used for advertising, analytics and fraud prevention.</p>
 
 <h2>2. Data Stored on Your Device</h2>
@@ -28,6 +28,7 @@
     <li><strong>Game progress:</strong> learned words, coins earned, daily streak, achievements, and saved game state.</li>
     <li><strong>Preferences:</strong> language, theme (light/dark), sound and text-to-speech settings, difficulty level.</li>
     <li><strong>Learning data:</strong> flashcard review queue, word translations, and daily challenge progress.</li>
+    <li><strong>Usage statistics setting:</strong> whether anonymous usage statistics are on, and a random identifier of this installation.</li>
     <li><strong>Reminder settings:</strong> whether daily reminders are on and the time you chose.</li>
     <li><strong>Purchase status:</strong> whether you bought "Remove ads", so ads stay off without a network connection. It is kept when you reset progress.</li>
 </ul>
@@ -46,9 +47,25 @@
 <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the App shows Google's consent form (Google User Messaging Platform) before ads are requested, and personalized ads are shown only if you agree. You can change or withdraw your choice at any time in the App: <strong>Settings → Privacy options</strong> (shown in these regions). If you decline, you may still see non-personalized or limited ads.</p>
 <p>Google AdMob may collect certain device information (such as advertising identifier, device type, and OS version) to serve ads. For more information, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
-<h2>4. Third-Party Services</h2>
+<h2>4. Anonymous Usage Statistics (Analytics)</h2>
+<p>To understand how the App is used and where it can be improved, Lexinfy sends anonymous usage statistics to <strong>PostHog</strong> (PostHog Inc.), an analytics service that processes them on our behalf. The statistics are stored on PostHog's servers in the European Union (Frankfurt, Germany). They are on by default.</p>
+<p><strong>What is sent:</strong></p>
+<ul>
+    <li>App events, for example: the App was installed, opened or moved to the background; a screen was opened; an introduction step was opened or finished; a game was started, finished or left (difficulty level, number of words in the puzzle and words found, hints used, number of words learned so far, streak length, whether the daily goal was reached); a flashcard quiz was finished (number of answers and correct answers); words were added to the review list (how many); a hint was used; a reward for a video ad was given; an ad was shown (its type only); notification permission was granted or not; the "Remove ads" offer was opened and from where; a purchase was started, completed, pending, cancelled, failed (and at which step) or restored</li>
+    <li>Device and app information: device model, Android version, app version, app language, time zone, and whether you bought "Remove ads"</li>
+    <li>Your approximate country, derived from your IP address when the statistics arrive. The IP address itself is discarded and not stored</li>
+    <li>A random identifier created for this installation of the App. It is not linked to your name, email, Google account or advertising ID</li>
+</ul>
+<p><strong>What is never sent to PostHog:</strong> which words you found, learned or searched for, your name, email or Google account, payment details, the advertising ID, contacts or your precise location.</p>
+<p>We do not use these statistics for advertising, we do not sell them, and we do not combine them with data from Google AdMob or other sources.</p>
+<p><strong>How to turn it off:</strong> open Settings in the App and switch off "Share anonymous usage stats". When it is off, no usage statistics are sent. You can switch it back on at any time. This switch is separate from the ad choices in section 3.</p>
+<p><strong>Retention:</strong> statistics are kept for up to one year and then deleted automatically.</p>
+<p><strong>European Economic Area and UK:</strong> Lipify is the controller of these statistics and PostHog Inc. is our processor. We process them on the basis of our legitimate interest in keeping the App working well and improving it (Art. 6(1)(f) GDPR). You can object at any time by turning them off in Settings, and you can lodge a complaint with your local data protection authority.</p>
+
+<h2>5. Third-Party Services</h2>
 <p>The App uses the following third-party services:</p>
 <ul>
+    <li><strong>PostHog</strong> — anonymous usage statistics (section 4). <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog Privacy Policy</a></li>
     <li><strong>Google AdMob</strong> — for displaying advertisements. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
     <li><strong>Google User Messaging Platform</strong> — for asking for ad consent where required. <a href="https://developers.google.com/admob/android/privacy" target="_blank" rel="noopener">About UMP</a></li>
     <li><strong>Google Play Billing</strong> — processes the optional one-time "Remove ads" purchase. Payment is handled entirely by Google Play under your Google account; we do not receive your payment details. The App only receives the purchase status from Google Play to turn ads off and to restore the purchase on a new device. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>, <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice" target="_blank" rel="noopener">Google Payments Privacy Notice</a></li>
@@ -57,30 +74,31 @@
 </ul>
 <p>When you share the App or a game result, your device's share menu opens and you choose where to send it. We do not receive what you share.</p>
 
-<h2>5. Notifications</h2>
-<p>Daily reminders are off by default. If you turn them on in Settings, the App asks for permission to show notifications and schedules reminders on your device at the time you choose. Reminders are created locally and are restored after your device restarts (this is why the App may start briefly when your device boots). No reminder data leaves your device. You can turn reminders off in the App's settings or in your device's notification settings at any time.</p>
+<h2>6. Notifications</h2>
+<p>Daily reminders are off by default. If you turn them on in Settings, the App asks for permission to show notifications and schedules reminders on your device at the time you choose. Reminders are created locally and are restored after your device restarts (this is why the App may start briefly when your device boots). Your reminder time does not leave your device; usage statistics only record whether you allowed notifications (section 4). You can turn reminders off in the App's settings or in your device's notification settings at any time.</p>
 
-<h2>6. Internet Access</h2>
-<p>The App uses internet access only to load advertisements and to talk to Google Play for the optional purchase. All game functionality works offline.</p>
+<h2>7. Internet Access</h2>
+<p>The App uses internet access only to load advertisements, to talk to Google Play for the optional purchase and to send anonymous usage statistics (section 4). All game functionality works offline.</p>
 
-<h2>7. Data Security</h2>
-<p>Since all user data is stored locally on your device and we do not collect or transmit any personal information, your data is protected by your device's built-in security features.</p>
+<h2>8. Data Security</h2>
+<p>Your game data is stored locally on your device and is protected by your device's built-in security features. Anonymous usage statistics are sent over an encrypted connection (HTTPS).</p>
 <p>If backup is turned on for your device, Android may include the App's local data in your device backup to your Google account and restore it when you reinstall the App. This backup is handled by Android and Google; we have no access to it.</p>
 
-<h2>8. Children's Privacy</h2>
+<h2>9. Children's Privacy</h2>
 <p>Lexinfy is intended for a general audience and is not directed at children under 13 (or the minimum age required in your country). We do not knowingly collect personal information from children. Ads in the App are limited to a family-friendly content rating (PG). If you are a parent or guardian and believe your child has provided personal information through the App, please contact us and we will help remove it.</p>
 
-<h2>9. Your Rights</h2>
+<h2>10. Your Rights</h2>
 <p>You have full control over your data:</p>
 <ul>
-    <li><strong>Access & Deletion:</strong> All data is on your device. You can reset your progress in settings or uninstall the App to delete all data. To also remove it from your Google account backup, delete the App's backup in your device backup settings.</li>
+    <li><strong>Access & Deletion:</strong> Your game data is on your device. You can reset your progress in settings or uninstall the App to delete all data. To also remove it from your Google account backup, delete the App's backup in your device backup settings.</li>
+    <li><strong>Usage statistics:</strong> Turn them off in Settings at any time. Uninstalling the App or clearing its data also resets the random identifier; for questions about statistics already sent, contact us.</li>
     <li><strong>Opt out of ads:</strong> You can adjust ad personalization settings in your device's system settings, and change your ad consent as described in section 3.</li>
 </ul>
 
-<h2>10. Changes to This Policy</h2>
+<h2>11. Changes to This Policy</h2>
 <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
 
-<h2>11. Contact Us</h2>
+<h2>12. Contact Us</h2>
 <p>If you have any questions about this Privacy Policy, please contact us at:</p>
 <p><strong>Email:</strong> <a href="mailto:lipify24@gmail.com">lipify24@gmail.com</a></p>
 </main>

@@ -12,13 +12,13 @@
 <header class="doc-head">
   <p class="app">Brainstage</p>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: December 20, 2026</p>
+  <p class="updated">Last updated: December 22, 2026</p>
 </header>
 <main class="doc">
 <p>This Privacy Policy explains how Brainstage ("the App", "we", "us") handles information. Brainstage is made by Lipify.</p>
 
 <h2>1. Information We Collect</h2>
-<p><strong>We, the developer, do not collect or receive any personal information.</strong> We have no servers and no access to your data. Everything you create in the App is stored only on your device.</p>
+<p><strong>We do not ask for your name, email or any account.</strong> Your game progress is stored only on your device. The only information we receive is anonymous usage statistics (see section 4), which you can turn off in Settings.</p>
 <p>The App includes the Google Mobile Ads SDK (Google AdMob), which collects certain data from your device to show ads, as described in section 3: your IP address (used to estimate approximate location), interactions with ads and the App, diagnostic information, and device identifiers such as the advertising ID. This data is sent to Google, encrypted in transit, and used for advertising, analytics and fraud prevention.</p>
 
 <h2>2. Data Stored on Your Device</h2>
@@ -26,8 +26,8 @@
     <li>Your game progress: coins, experience and level, best blitz score, daily ladder streak and today's result, trophies, correct answers per topic, and which questions you have already seen (so the App can show new ones).</li>
     <li>Your avatar, title and studio choices, and items you unlocked in the shop.</li>
     <li>Whether you bought Brainstage VIP (the purchase itself is also kept by Google Play, so it can be restored).</li>
-    <li>App settings and preferences: language and sound.</li>
-    <li>All quiz questions are built into the App; playing does not send your answers anywhere. Sharing your daily result only happens when you tap Share, and you choose where to send it.</li>
+    <li>App settings and preferences: language, sound, vibration and whether usage statistics are on.</li>
+    <li>All quiz questions are built into the App; the questions you get and the answers you pick are not sent anywhere (usage statistics only count them, see section 4). Sharing your daily result only happens when you tap Share, and you choose where to send it.</li>
 </ul>
 <p>If backup is turned on for your device, Android may include the App's local data in your device backup to your Google account and restore it when you reinstall the App. This backup is handled by Android and Google; we have no access to it.</p>
 
@@ -36,36 +36,53 @@
 <h3>Ad consent (EEA, UK and Switzerland)</h3>
 <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the App asks for your consent with Google's consent form (Google User Messaging Platform) before ads are requested, and personalized ads are shown only if you agree. You can change or withdraw your choice at any time in the App: <strong>Settings → Privacy options</strong>. If you decline, you may still see non-personalized or limited ads.</p>
 
-<h2>4. Third-Party Services</h2>
+<h2>4. Anonymous Usage Statistics (Analytics)</h2>
+<p>To understand how the App is used and where it can be improved, Brainstage sends anonymous usage statistics to <strong>PostHog</strong> (PostHog Inc.), an analytics service that processes them on our behalf. The statistics are stored on PostHog's servers in the European Union (Frankfurt, Germany). They are on by default.</p>
+<p><strong>What is sent:</strong></p>
 <ul>
+    <li>App events, for example: the App was installed, opened or moved to the background; a screen was opened; a game was started or finished (game mode, how it ended, number of correct answers, games played, your level); a lifeline was used or brought back; an item was bought in the shop for coins (its type and price in coins); an ad was shown (its type only); the VIP screen was opened and from where; a VIP purchase was started, completed, pending, cancelled, failed (and at which step) or restored</li>
+    <li>Device and app information: device model, Android version, app version, app language, time zone, and whether you have Brainstage VIP</li>
+    <li>Your approximate country, derived from your IP address when the statistics arrive. The IP address itself is discarded and not stored</li>
+    <li>A random identifier created for this installation of the App. It is not linked to your name, email, Google account or advertising ID</li>
+</ul>
+<p><strong>What is never sent to PostHog:</strong> your name, email or Google account, payment details, the advertising ID, contacts or your precise location.</p>
+<p>We do not use these statistics for advertising, we do not sell them, and we do not combine them with data from Google AdMob or other sources.</p>
+<p><strong>How to turn it off:</strong> open Settings in the App and switch off "Share anonymous usage stats". When it is off, no usage statistics are sent. You can switch it back on at any time. This switch is separate from the ad choices in section 3.</p>
+<p><strong>Retention:</strong> statistics are kept for up to one year and then deleted automatically.</p>
+<p><strong>European Economic Area and UK:</strong> Lipify is the controller of these statistics and PostHog Inc. is our processor. We process them on the basis of our legitimate interest in keeping the App working well and improving it (Art. 6(1)(f) GDPR). You can object at any time by turning them off in Settings, and you can lodge a complaint with your local data protection authority.</p>
+
+<h2>5. Third-Party Services</h2>
+<ul>
+    <li><strong>PostHog</strong> — anonymous usage statistics (section 4). <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog Privacy Policy</a></li>
     <li><strong>Google AdMob</strong> — advertising. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
     <li><strong>Google User Messaging Platform</strong> — ad consent where required. <a href="https://developers.google.com/admob/android/privacy" target="_blank" rel="noopener">About UMP</a></li>
     <li><strong>Google Play Billing</strong> — in-app purchases and subscriptions are processed by Google Play under your Google account. We do not receive your payment information. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
     <li><strong>Google Play</strong> — app distribution and updates. The App may ask you to rate it using the Google Play In-App Review dialog; your rating and review go directly to Google Play under your Google account, and we never see who left them.</li>
 </ul>
 
-<h2>5. Permissions</h2>
+<h2>6. Permissions</h2>
 <p>The App asks you for no runtime permissions. It declares only the following install-time permissions, which are granted automatically:</p>
 <ul>
-    <li><strong>Internet and network state</strong> — to load ads and to talk to Google Play for purchases. Questions and your progress never leave your device.</li>
+    <li><strong>Internet and network state</strong> — to load ads, to talk to Google Play for purchases and to send anonymous usage statistics (section 4).</li>
     <li><strong>Advertising ID and ad services</strong> (added by the Google Mobile Ads SDK) — for ads as described in section 3.</li>
     <li><strong>Google Play Billing</strong> — for the optional Brainstage VIP purchase.</li>
     <li><strong>Wake lock and foreground service</strong> (added by Google libraries) — used internally by those libraries; the App does not run in the background.</li>
 </ul>
 
-<h2>6. Children's Privacy</h2>
+<h2>7. Children's Privacy</h2>
 <p>Brainstage is intended for a general audience and is not directed at children under 13 (or the minimum age required in your country). We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided personal information through the App, please contact us and we will help remove it.</p>
 
-<h2>7. Your Rights and Data Deletion</h2>
+<h2>8. Your Rights and Data Deletion</h2>
 <ul>
-    <li><strong>Access and deletion:</strong> all data is on your device. You can delete it in the App or by uninstalling the App. To also remove it from your Google account backup, delete the App's backup in your device backup settings.</li>
+    <li><strong>Access and deletion:</strong> your game data is on your device. You can delete it in the App or by uninstalling the App. To also remove it from your Google account backup, delete the App's backup in your device backup settings.</li>
+    <li><strong>Usage statistics:</strong> turn them off in Settings at any time. Uninstalling the App or clearing its data also resets the random identifier; for questions about statistics already sent, contact us.</li>
     <li><strong>Ads:</strong> change your ad consent in Settings → Privacy options (where shown) and ad personalization in your device settings.</li>
 </ul>
 
-<h2>8. Changes to This Policy</h2>
+<h2>9. Changes to This Policy</h2>
 <p>We may update this Privacy Policy from time to time. Changes are posted on this page with an updated "Last updated" date.</p>
 
-<h2>9. Contact Us</h2>
+<h2>10. Contact Us</h2>
 <p>If you have any questions about this Privacy Policy, contact us at <a href="mailto:lipify24@gmail.com">lipify24@gmail.com</a>.</p>
 </main>
 <footer class="doc-foot">

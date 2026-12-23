@@ -12,7 +12,7 @@
 <header class="doc-head">
   <p class="app">Jumpilio</p>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: December 5, 2026</p>
+  <p class="updated">Last updated: December 23, 2026</p>
 </header>
 <main class="doc">
 
@@ -20,7 +20,7 @@
     <p>This Privacy Policy describes how Jumpilio ("the Game", "we", "us") handles your information. We are committed to protecting your privacy.</p>
 
     <h2>1. Information We Collect</h2>
-    <p>We, the developer, do <strong>not</strong> collect, store, or receive any personal information. All game data (scores, achievements, settings, coins) is stored <strong>locally on your device</strong> using SharedPreferences and is never sent to our servers (we have none).</p>
+    <p><strong>We do not ask for your name, email or any account.</strong> Your game data (scores, achievements, settings, coins) is stored <strong>locally on your device</strong>. The only information we receive is anonymous usage statistics (see section 3), which you can turn off in Settings.</p>
     <p>The Game includes the Google Mobile Ads SDK (AdMob), which collects some data from your device to show ads, as described in section 2.</p>
 
     <h2>2. Advertising</h2>
@@ -43,38 +43,54 @@
     <h3>Ad consent (EEA, UK and Switzerland)</h3>
     <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the Game asks for your consent before personalized ads are shown, using Google's User Messaging Platform (UMP), a consent tool certified under the IAB Transparency &amp; Consent Framework. Until you make a choice, ads are not requested. You can change or withdraw your choice at any time in the Game: <strong>Settings &rarr; Privacy options</strong>. If you decline, you may still see non-personalized or limited ads.</p>
 
-    <h2>3. Third-Party Services</h2>
+    <h2>3. Anonymous Usage Statistics (Analytics)</h2>
+<p>To understand how the Game is used and where it can be improved, Jumpilio sends anonymous usage statistics to <strong>PostHog</strong> (PostHog Inc.), an analytics service that processes them on our behalf. The statistics are stored on PostHog's servers in the European Union (Frankfurt, Germany). They are on by default.</p>
+<p><strong>What is sent:</strong></p>
+<ul>
+    <li>Game events, for example: the Game was installed, opened or moved to the background; a screen was opened; the tutorial was started or finished; a level or an endless run was started or ended (the level number, whether it was won, lost or left, stars, height, play time, whether a revive was used); a skin was unlocked and how; the daily bonus was claimed; an ad was shown or was not available, and which reward it gave (never which ad it was); the "Remove ads" offer was opened and from where; a purchase was started, completed, pending, cancelled, failed (and at which step) or restored</li>
+    <li>Device and app information: device model, Android version, app version, app language, time zone, and whether you bought "Remove ads"</li>
+    <li>Your approximate country, derived from your IP address when the statistics arrive. The IP address itself is discarded and not stored</li>
+    <li>A random identifier created for this installation of the Game. It is not linked to your name, email, Google account or advertising ID</li>
+</ul>
+<p><strong>What is never sent to PostHog:</strong> your name, email or Google account, payment details, the advertising ID, contacts or your precise location.</p>
+<p>We do not use these statistics for advertising, we do not sell them, and we do not combine them with data from Google AdMob or other sources.</p>
+<p><strong>How to turn it off:</strong> open Settings in the Game and switch off "Share anonymous usage stats". When it is off, no usage statistics are sent. You can switch it back on at any time. This switch is separate from the ad choices in section 2.</p>
+<p><strong>Retention:</strong> statistics are kept for up to one year and then deleted automatically.</p>
+<p><strong>European Economic Area and UK:</strong> Lipify is the controller of these statistics and PostHog Inc. is our processor. We process them on the basis of our legitimate interest in keeping the Game working well and improving it (Art. 6(1)(f) GDPR). You can object at any time by turning them off in Settings, and you can lodge a complaint with your local data protection authority.</p>
+
+    <h2>4. Third-Party Services</h2>
     <p>The Game uses the following third-party services that may collect data:</p>
     <ul>
+        <li><strong>PostHog</strong> &mdash; anonymous usage statistics, see section 3 (<a href="https://posthog.com/privacy" target="_blank">PostHog Privacy Policy</a>)</li>
         <li><strong>Google AdMob</strong> &mdash; advertising (<a href="https://support.google.com/admob/answer/6128543" target="_blank">AdMob Privacy</a>)</li>
         <li><strong>Google User Messaging Platform</strong> &mdash; ad consent form (<a href="https://developers.google.com/admob/android/privacy" target="_blank">UMP</a>)</li>
         <li><strong>Google Play Billing</strong> &mdash; the optional "Remove ads" purchase is processed by Google Play under your Google account. We do not receive your payment information. Whether you bought "Remove ads" is stored on your device so it works offline, and can be restored in Settings &rarr; Restore purchases.</li>
         <li><strong>Google Play Services</strong> &mdash; app distribution and updates. The Game may ask you to rate it using the Google Play In-App Review dialog; your rating and review go directly to Google Play under your Google account, and we never see who left them.</li>
     </ul>
 
-    <h2>4. Children's Privacy</h2>
+    <h2>5. Children's Privacy</h2>
     <p>Jumpilio is intended for users aged 13 and older and is not directed at children under 13. We do <strong>not</strong> knowingly collect personal information from children. The Game:</p>
     <ul>
-        <li>Does <strong>not</strong> send any personal data to us</li>
+        <li>Does <strong>not</strong> ask for a name, email or any other contact details; the usage statistics (section 3) are anonymous</li>
         <li>Restricts all ads to content rated <strong>T (Teen) or below</strong></li>
         <li>Contains no user accounts, social features, or chat functionality</li>
     </ul>
     <p>If you are a parent or guardian and have any concerns, please contact us.</p>
 
-    <h2>5. Data Storage and Security</h2>
-    <p>All game progress (scores, achievements, statistics, coins, settings, purchased skins, whether "Remove ads" was bought) is stored locally on your device using SharedPreferences. We do not operate any servers or databases that store user data. If Android backup is turned on for your device, this local game data may be included in your device backup to your Google account and restored when you reinstall the Game; this backup is handled by Android and Google, and we have no access to it. Uninstalling the Game deletes the data from your device; to also remove it from backups, delete the Game's backup in your Google account settings (Google &rarr; Backup).</p>
-    <p>The Game does <strong>not</strong> require an internet connection to play. Internet is only used to load and display advertisements.</p>
+    <h2>6. Data Storage and Security</h2>
+    <p>All game progress (scores, achievements, statistics, coins, settings, purchased skins, whether "Remove ads" was bought) is stored locally on your device using SharedPreferences. It is not uploaded to us; only the anonymous usage statistics described in section 3 leave your device, encrypted in transit, unless you turn them off. If Android backup is turned on for your device, this local game data may be included in your device backup to your Google account and restored when you reinstall the Game; this backup is handled by Android and Google, and we have no access to it. Uninstalling the Game deletes the data from your device; to also remove it from backups, delete the Game's backup in your Google account settings (Google &rarr; Backup).</p>
+    <p>The Game does <strong>not</strong> require an internet connection to play. Internet is used to load and display advertisements, show the ad consent form, process purchases and the rating dialog through Google Play, and send anonymous usage statistics (section 3).</p>
 
-    <h2>6. Your Rights</h2>
-    <p>Since we do not collect personal data, there is no personal data for us to provide, modify, or delete. You can change your ad consent in the Game (Settings &rarr; Privacy options, where available), and reset your advertising ID or opt out of personalized ads through your device settings:</p>
+    <h2>7. Your Rights</h2>
+    <p>Your game data is on your device: you can delete it by clearing the Game's data or uninstalling it. You can turn off usage statistics in the Game at any time (Settings &rarr; "Share anonymous usage stats"); uninstalling the Game or clearing its data also resets the random identifier. For questions about statistics already sent, or to ask for their deletion, contact us. You can also change your ad consent in the Game (Settings &rarr; Privacy options, where available), and reset your advertising ID or opt out of personalized ads through your device settings:</p>
     <ul>
         <li><strong>Android:</strong> Settings &rarr; Google &rarr; Ads &rarr; Reset advertising ID / Opt out of Ads Personalization</li>
     </ul>
 
-    <h2>7. Changes to This Policy</h2>
+    <h2>8. Changes to This Policy</h2>
     <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated date. Continued use of the Game after changes constitutes acceptance.</p>
 
-    <h2>8. Contact Us</h2>
+    <h2>9. Contact Us</h2>
     <p>If you have any questions about this Privacy Policy, please contact us at:</p>
     <p><a href="mailto:jumpilio.app@gmail.com">jumpilio.app@gmail.com</a></p>
 </main>
